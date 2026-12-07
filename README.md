@@ -10,11 +10,11 @@ Mostly working with knowledge graphs ([RDF](https://www.w3.org/RDF/), [SPARQL](h
 
 ## 🧞 Recent Work
 <!-- contributions starts -->
+* [VCF Core Vocabulary: A Semantic Foundation for RDF Representations of VCF](https://eliascrum.info/publications/vcf-core-swat4hcls-2027/paper) - Presents VCF Core, a vocabulary with version-specific representations of VCF 4.1–4.5 that makes the context needed to interpret variant observations explicit, and shows through a reproducible assessment that it preserves all 210 specification-derived test cases and lets standard SPARQL join allele-level evidence to external annotations.
 * [Does SPARQL federation work in the real world? A case study over large biological SPARQL endpoints](https://eliascrum.info/publications/real-world-federation-iswc-2026/paper) - Presents an 18-month longitudinal study of 67 real-world federated biological SPARQL queries over more than 20 public endpoints, and shows that a) execution success declines over time with very few queries functional by June 2026, b) current algorithmic federation approaches perform substantially worse than manual federation, and c) work is needed to assess how to enable federation over public endpoints in the age of the LLM.
 * [Solid Cockpit - ESWC 2026 Poster](https://eliascrum.info/talks/posters/eswc-2026-print) - Poster overview of Solid Cockpit, a unified user interface for Solid Pods that combines data management, privacy control, notifications, and semantic querying.
 * [Solid Cockpit: Data manager, privacy editor, and query facilitator for Solid pods](https://eliascrum.info/publications/solid-cockpit-eswc-2026-demo/paper) - Presents Solid Cockpit, a browser-based interface for managing Solid Pods that integrates data management, privacy-aware permission workflows, and embedded SPARQL querying with result materialization.
 * [From VCF to RDF: RML-Based Conversion Approaches for the Semantic Representation of Variant Data](https://eliascrum.info/publications/vcf-to-rdf-rml-swat4hcls-2026/paper) - Presents an RML-based approach for converting VCF genomic variant files into RDF using established ontologies, targeting more interoperable, queryable, and privacy-aware variant data representation.
-* [SWAT4HCLS 2026 Poster: From VCF to RDF](https://eliascrum.info/talks/posters/swat4hcls-2026) - Poster presenting an RML-based method for converting full VCF variant files into RDF with stronger structure, provenance, interoperability, and privacy-aware semantics.
 <!-- contributions ends -->
 
 ## 🚀 Recent Releases
